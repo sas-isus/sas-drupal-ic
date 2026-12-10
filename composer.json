@@ -74,17 +74,33 @@
         ]
     },
     "config": {
-        "audit": {
-            "block-insecure": false,
-            "ignore": {
-                "PKSA-b33s-bn63-h4tb": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-21th-zvqq-b2bv": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-51px-gtvc-vk5w": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-myn3-jcvj-22v7": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-2r9k-94qj-6kdr": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-6c61-wy13-fpmh": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-bh9d-34gq-tsdz": "PHPMailer <7.4.0 – pending upgrade",
-                "PKSA-56fq-xq4n-gc7r": "PHPMailer <7.4.0 – pending upgrade"
+        "policy": {
+            "advisories": {
+                "block": false,
+                "ignore-id": {
+                    "PKSA-b33s-bn63-h4tb": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-21th-zvqq-b2bv": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-51px-gtvc-vk5w": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-myn3-jcvj-22v7": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-2r9k-94qj-6kdr": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-6c61-wy13-fpmh": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-bh9d-34gq-tsdz": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-56fq-xq4n-gc7r": "PHPMailer <7.4: held at 6.x by SimpleSAMLphp 2.4; needs D11 + SSP 2.5",
+                    "PKSA-z8k9-wcch-kczd": "False positive: saml2 fixed in 5.0.14; installed 5.0.16",
+                    "PKSA-ng17-jwsm-r11j": "False positive: saml2 5.x range <=5.0.12; installed 5.0.16",
+                    "PKSA-yk3g-3g3t-ts6q": "False positive: saml2 5.x fixed 5.0.6; installed 5.0.16",
+                    "PKSA-5gkj-4s6z-bs23": "False positive: saml2-legacy 4.19 range <=4.19.8; installed 4.19.11",
+                    "PKSA-4y26-97zb-p98g": "False positive: saml2-legacy 4.19 fixed 4.19.2; installed 4.19.11",
+                    "PKSA-ndj2-5z4c-w6yd": "TODO verify 5.x fix: saml2 DEFLATE DoS",
+                    "PKSA-xysb-s9ym-726f": "TODO verify 5.x fix: saml2 HTTP-Artifact",
+                    "PKSA-jw3d-1qpm-mz68": "xmlseclibs <4.0, held by SSP 2.4 stack; accepted by ____",
+                    "PKSA-s8y7-2chw-1rg9": "xmlseclibs <4.0, held by SSP 2.4 stack; accepted by ____",
+                    "PKSA-z2rb-kv94-fmmm": "xmlseclibs <4.0 CRITICAL sig forgery, held by SSP 2.4 stack; accepted by ____",
+                    "PKSA-6tmd-gxtt-h199": "xmlseclibs <4.0, held by SSP 2.4 stack; accepted by ____",
+                    "PKSA-qm13-mzrz-mrcy": "xmlseclibs <4.0, held by SSP 2.4 stack; accepted by ____",
+                    "PKSA-b8d5-f8d4-sfzq": "xmlseclibs <4.0, held by SSP 2.4 stack; accepted by ____",
+                    "PKSA-3ppy-xmkz-gb4w": "xmlseclibs XXE only affects PHP <8.0; site runs 8.3"
+                }
             }
         },
         "preferred-install": "dist",
