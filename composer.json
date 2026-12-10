@@ -75,7 +75,17 @@
     },
     "config": {
         "audit": {
-            "block-insecure": false
+            "block-insecure": false,
+            "ignore": {
+                "PKSA-b33s-bn63-h4tb": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-21th-zvqq-b2bv": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-51px-gtvc-vk5w": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-myn3-jcvj-22v7": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-2r9k-94qj-6kdr": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-6c61-wy13-fpmh": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-bh9d-34gq-tsdz": "PHPMailer <7.4.0 – pending upgrade",
+                "PKSA-56fq-xq4n-gc7r": "PHPMailer <7.4.0 – pending upgrade"
+            }
         },
         "preferred-install": "dist",
         "sort-packages": false,
