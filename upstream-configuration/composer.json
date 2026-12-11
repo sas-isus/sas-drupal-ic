@@ -115,7 +115,8 @@
         "drupal/seckit": "^2.0",
         "drupal/flood_control": "^3.0",
         "drupal/smtp": "^1.4",
-        "drupal/image_widget_crop": "^3.0"
+        "drupal/image_widget_crop": "^3.0",
+        "twig/twig": "^3.31.1"
     },
     "extra": {
     },
