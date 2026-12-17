@@ -116,7 +116,8 @@
         "drupal/flood_control": "^3.0",
         "drupal/smtp": "^1.4",
         "drupal/image_widget_crop": "^3.0",
-        "twig/twig": "^3.31.1"
+        "twig/twig": "^3.31.1",
+        "simplesamlphp/saml2-legacy": "^4.19.12"
     },
     "extra": {
     },
